@@ -1,0 +1,37 @@
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Python cache and testing
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# University submission files
+0052_Nemri/
+0052_Nemri.zip
+Assignment6.pdf
+
+# University-provided datasets
+data/

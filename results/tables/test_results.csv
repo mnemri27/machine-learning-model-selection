@@ -1,0 +1,3 @@
+Model,CV AUC,Test AUC
+Best Model,0.8845436973026365,0.8734154508490791
+Trivial Classifier,,0.5

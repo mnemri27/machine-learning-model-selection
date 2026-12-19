@@ -1,0 +1,2 @@
+Classifier,Standardization,Hyperparameters,Mean AUC,Std AUC
+RF,False,"{'n_estimators': 200, 'max_depth': 10}",0.8845436973026365,0.019998725683083363
